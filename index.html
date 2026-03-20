@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error": "#ff6e84",
+              "surface": "#0e0e0f",
+              "on-error-container": "#ffb2b9",
+              "secondary-fixed": "#80deff",
+              "tertiary-container": "#fb2a60",
+              "tertiary-fixed": "#ff909e",
+              "inverse-on-surface": "#565556",
+              "on-primary-container": "#220076",
+              "outline": "#767576",
+              "surface-container-highest": "#262627",
+              "primary": "#b0a2ff",
+              "on-secondary-fixed-variant": "#00586d",
+              "secondary-fixed-dim": "#37d4ff",
+              "primary-fixed-dim": "#9581ff",
+              "outline-variant": "#484849",
+              "surface-variant": "#262627",
+              "error-dim": "#d73357",
+              "tertiary-dim": "#e51152",
+              "on-tertiary": "#480013",
+              "surface-dim": "#0e0e0f",
+              "error-container": "#a70138",
+              "on-tertiary-container": "#000000",
+              "on-surface-variant": "#adaaab",
+              "on-secondary-container": "#eef9ff",
+              "surface-container-low": "#131314",
+              "surface-container-lowest": "#000000",
+              "on-background": "#ffffff",
+              "surface-container": "#1a191b",
+              "on-primary": "#2d0096",
+              "on-secondary": "#004050",
+              "inverse-surface": "#fcf8f9",
+              "surface-container-high": "#201f21",
+              "on-tertiary-fixed": "#39000e",
+              "primary-fixed": "#a292ff",
+              "inverse-primary": "#5e30fb",
+              "on-secondary-fixed": "#003a48",
+              "secondary-container": "#00677f",
+              "on-error": "#490013",
+              "surface-bright": "#2c2c2d",
+              "on-tertiary-fixed-variant": "#780026",
+              "secondary": "#00cffc",
+              "on-primary-fixed": "#000000",
+              "secondary-dim": "#00c0ea",
+              "primary-dim": "#7556ff",
+              "background": "#0e0e0f",
+              "on-primary-fixed-variant": "#2b0090",
+              "on-surface": "#ffffff",
+              "tertiary": "#ff6e84",
+              "tertiary-fixed-dim": "#ff788c",
+              "primary-container": "#a292ff",
+              "surface-tint": "#b0a2ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        body {
+            background-color: #0e0e0f;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(26, 25, 27, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(176, 162, 255, 0.08) 0%, rgba(0, 207, 252, 0.05) 50%, transparent 100%);
+        }
+        .glow-dot {
+            filter: blur(80px);
+        }
+        .hero-image-mask {
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+
+<!-- Logo -->
+<div class="text-xl font-bold tracking-tighter text-zinc-100 font-headline uppercase">
+Gelase GAUTHO
+</div>
+
+<!-- Menu Desktop -->
+<div class="hidden md:flex items-center gap-10 font-manrope tracking-tight text-sm font-medium uppercase">
+<a class="text-indigo-400 font-bold border-b border-indigo-500/50 pb-1" href="#">Accueil</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./projets.html">Projets</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./experience.html">Expérience</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./contact.html">Contact</a>
+</div>
+
+<!-- CV + Hamburger -->
+<div class="flex items-center gap-4">
+
+<a href="./cv.html">
+<button class="bg-primary-dim text-on-primary font-bold px-6 py-2 rounded-md scale-95 active:scale-90 transition-transform">
+CV
+</button>
+</a>
+
+<!-- Hamburger -->
+<button id="menu-btn" class="md:hidden text-zinc-100 focus:outline-none">
+
+<svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+d="M4 6h16M4 12h16M4 18h16"/>
+
+</svg>
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Menu Mobile -->
+<div id="mobile-menu" class="hidden md:hidden flex flex-col items-center gap-6 pb-6 text-sm uppercase font-medium bg-zinc-950/95">
+
+<a class="text-indigo-400 font-bold" href="#">Accueil</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./projets.html">Projets</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./experience.html">Expérience</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./contact.html">Contact</a>
+
+</div>
+
+</nav>
+
+<script>
+
+const btn = document.getElementById("menu-btn");
+const menu = document.getElementById("mobile-menu");
+
+btn.addEventListener("click", () => {
+
+menu.classList.toggle("hidden");
+
+});
+
+</script>
+<!-- Hero Canvas -->
+<main class="relative min-h-screen flex flex-col justify-center items-center pt-20 px-6 overflow-hidden">
+<!-- Ambient Background Light -->
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/20 glow-dot rounded-full pointer-events-none"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary/15 glow-dot rounded-full pointer-events-none"></div>
+<div class="absolute inset-0 hero-gradient pointer-events-none"></div>
+<div class="max-w-7xl w-full mx-auto relative z-10">
+<!-- Layout with Image -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left: Text Content -->
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary-dim/10 border border-tertiary/20">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="text-[10px] uppercase tracking-widest font-bold text-tertiary">Disponible pour vos projets</span>
+</div>
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tighter leading-[0.9] text-white">Bâtir le <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Futur</span> avec Précision &amp; Innovation</h1>
+<div class="space-y-8 max-w-xl">
+<p class="text-on-surface-variant text-lg font-light leading-relaxed border-l-2 border-primary/30 pl-6">Conception d'architectures numériques de haute performance. Spécialisé dans les écosystèmes web évolutifs grâce à une expérience professionnelle d'élite et une recherche constante de l'excellence technique.</p>
+<div class="flex flex-wrap gap-4 pt-4">
+
+    <a href="./projets.html">
+    <button class="bg-gradient-to-r from-primary-dim to-secondary-dim text-on-primary font-semibold px-8 py-4 rounded-md flex items-center gap-3 hover:brightness-110 transition-all active:scale-95 group">Voir les Projets <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span> </button>
+    </a>
+    
+    <a href="./contact.html">
+    <button class="bg-surface-bright/10 backdrop-blur-md border border-outline-variant/20 text-on-surface font-medium px-8 py-4 rounded-md hover:bg-surface-bright/20 transition-all active:scale-95">Me Contacter</button>
+    </a>
+</div>
+</div>
+</div>
+<!-- Right: Profile Image with Glassmorphic Frame -->
+<div class="lg:col-span-5 relative group">
+<div class="absolute -inset-4 bg-gradient-to-tr from-primary/20 to-secondary/20 blur-2xl opacity-50 group-hover:opacity-80 transition-opacity"></div>
+<div class="relative aspect-[4/5] rounded-3xl overflow-hidden border border-white/10 glass-card p-2">
+<div class="relative h-full w-full rounded-2xl overflow-hidden">
+<img alt="Portrait" class="h-full w-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100" src="./IMG_2103.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+</div>
+</div>
+<!-- Experience Floating Badge -->
+<div class="absolute -bottom-6 -left-6 bg-surface-container-highest/90 backdrop-blur-xl border border-white/10 p-6 rounded-2xl shadow-2xl hidden md:block">
+<div class="flex items-center gap-4">
+<div class="text-4xl font-headline font-black text-primary">04</div>
+<div class="text-[10px] uppercase tracking-widest font-bold leading-tight text-on-surface-variant">Années de<br/>Maîtrise Technique</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Insight Section -->
+<div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Project Metric Card -->
+<div class="glass-card p-8 rounded-xl border-t border-white/5 group hover:bg-surface-container-highest transition-colors">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="layers">layers</span>
+<span class="text-xs font-label text-outline uppercase tracking-widest">Actif</span>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-2">10+ Projets en Entreprise et 5 en indépendant</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Des micro-interactions aux architectures cloud-natives complexes.</p>
+</div>
+<!-- Experience Code Block -->
+<div class="md:col-span-2 relative overflow-hidden bg-surface-container-lowest p-1 rounded-xl group">
+<div class="absolute inset-0 bg-primary/10 blur-[40px] opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative bg-black rounded-lg p-8 flex flex-col md:flex-row justify-between items-center gap-8 h-full">
+<div class="space-y-4">
+<div class="flex gap-2">
+<span class="w-3 h-3 rounded-full bg-error/40"></span>
+<span class="w-3 h-3 rounded-full bg-secondary-dim/40"></span>
+<span class="w-3 h-3 rounded-full bg-primary/40"></span>
+</div>
+<div class="font-mono text-sm space-y-1">
+<p class="text-primary-dim">const <span class="text-white">Expérience</span> = {</p>
+<p class="pl-4 text-on-surface-variant">années: <span class="text-secondary">8</span>,</p>
+<p class="pl-4 text-on-surface-variant">expertise: <span class="text-secondary">"Systèmes de Précision"</span>,</p>
+<p class="pl-4 text-on-surface-variant">poste: <span class="text-secondary">"Architecte Principal"</span></p>
+<p class="text-primary-dim">};</p>
+</div>
+</div>
+<div class="text-right">
+<div class="text-5xl font-headline font-black text-outline/20 mb-2">PROJET</div>
+<p class="text-xs uppercase tracking-[0.2em] text-primary font-bold">Architecture Cloud Native</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Subtle Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 opacity-40">
+<span class="text-[10px] uppercase tracking-[0.3em] font-medium">Faites défiler pour explorer</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent"></div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 border-t border-zinc-800/30 bg-zinc-950">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="text-lg font-black text-zinc-200 font-headline">Gelase GAUTHO</div>
+
+<div class="font-inter text-xs tracking-widest uppercase text-zinc-500">© 2026 Dev Web. Expertise supérieure.</div>
+</div>
+</footer>
+</body></html>

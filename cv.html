@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;800&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface-variant": "#adaaab",
+              "surface-bright": "#2c2c2d",
+              "error-dim": "#d73357",
+              "primary-fixed-dim": "#9581ff",
+              "primary-dim": "#7556ff",
+              "surface-dim": "#0e0e0f",
+              "on-surface": "#ffffff",
+              "on-tertiary-container": "#000000",
+              "on-secondary-fixed-variant": "#00586d",
+              "surface-container": "#1a191b",
+              "error": "#ff6e84",
+              "secondary-dim": "#00c0ea",
+              "on-secondary-container": "#eef9ff",
+              "tertiary-fixed-dim": "#ff788c",
+              "secondary": "#00cffc",
+              "surface-container-lowest": "#000000",
+              "surface-tint": "#b0a2ff",
+              "inverse-surface": "#fcf8f9",
+              "surface-container-highest": "#262627",
+              "outline": "#767576",
+              "secondary-fixed-dim": "#37d4ff",
+              "on-primary-fixed-variant": "#2b0090",
+              "surface-container-high": "#201f21",
+              "primary-container": "#a292ff",
+              "on-secondary": "#004050",
+              "surface": "#0e0e0f",
+              "on-error-container": "#ffb2b9",
+              "surface-container-low": "#131314",
+              "on-error": "#490013",
+              "error-container": "#a70138",
+              "tertiary": "#ff6e84",
+              "tertiary-dim": "#e51152",
+              "on-primary": "#2d0096",
+              "inverse-primary": "#5e30fb",
+              "tertiary-container": "#fb2a60",
+              "on-primary-fixed": "#000000",
+              "surface-variant": "#262627",
+              "on-background": "#ffffff",
+              "tertiary-fixed": "#ff909e",
+              "primary": "#b0a2ff",
+              "inverse-on-surface": "#565556",
+              "secondary-fixed": "#80deff",
+              "outline-variant": "#484849",
+              "secondary-container": "#00677f",
+              "on-tertiary-fixed": "#39000e",
+              "on-primary-container": "#220076",
+              "primary-fixed": "#a292ff",
+              "on-tertiary-fixed-variant": "#780026",
+              "background": "#0e0e0f",
+              "on-tertiary": "#480013",
+              "on-secondary-fixed": "#003a48"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(26, 25, 27, 0.6);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(118, 117, 118, 0.2);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #b0a2ff, #00cffc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-glow {
+            background: radial-gradient(circle at 50% 50%, rgba(176, 162, 255, 0.08) 0%, rgba(14, 14, 15, 0) 70%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+
+<!-- Logo -->
+<div class="text-xl font-bold tracking-tighter text-zinc-100 font-headline uppercase">
+Gelase GAUTHO
+</div>
+
+<!-- Menu Desktop -->
+<div class="hidden md:flex items-center gap-10 font-manrope tracking-tight text-sm font-medium uppercase">
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./index.html">Accueil</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./projets.html">Projets</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./experience.html">Expérience</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./contact.html">Contact</a>
+</div>
+
+<!-- CV + Hamburger -->
+<div class="flex items-center gap-4">
+
+<a href="#">
+<button class="bg-primary-dim text-on-primary font-bold px-6 py-2 rounded-md scale-95 active:scale-90 transition-transform">
+CV
+</button>
+</a>
+
+<!-- Hamburger -->
+<button id="menu-btn" class="md:hidden text-zinc-100 focus:outline-none">
+
+<svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+d="M4 6h16M4 12h16M4 18h16"/>
+
+</svg>
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden flex flex-col items-center gap-6 pb-6 text-sm uppercase font-medium bg-zinc-950/95">
+
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./index.html">Accueil</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./projets.html">Projets</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./experience.html">Expérience</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./contact.html">Contact</a>
+
+</div>
+
+</nav>
+
+<script>
+
+const btn = document.getElementById("menu-btn");
+const menu = document.getElementById("mobile-menu");
+
+btn.addEventListener("click", () => {
+menu.classList.toggle("hidden");
+});
+
+</script>
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 w-64 hidden xl:flex flex-col p-4 z-40 bg-zinc-900/40 backdrop-blur-2xl rounded-r-2xl h-[calc(100vh-2rem)] my-4 shadow-[20px_0_40px_rgba(0,0,0,0.3)]">
+<div class="flex items-center gap-3 mb-10 px-2">
+<div class="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-black overflow-hidden">
+<img alt="Developer Profile" class="w-full h-full object-cover" data-alt="Portrait of a professional young developer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUHl7-7pG0ktwc8-s2x_sDx-kFvWwQNsAMk3H5taIsD1-8ZfULrbaBEUiJ0gcrX228jZbqsRGtZWzY_ibqHCgyZvha57fxy92gXrq2sW_xHrRLrRII4LBOAdLkeobwewl6pNEb9BZw2fbfrhTDFV992H5rWXgozb7xbo_bN7cEZ1-HovcBvv9bxgOAVP6ATu29mZ4LMon5EL5MTkbhtIKdsj5eZlIAs4vjCfmGbxcI0mdNhrg-xC2nY1N1RJS_PTcO56sJQVDvYAYo"/>
+</div>
+<div>
+<p class="text-lg font-black text-white font-headline leading-tight">Portfolio</p>
+<p class="text-[10px] text-zinc-500 font-label uppercase tracking-widest">v2.0.24</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 font-manrope text-sm">
+<a class="flex items-center gap-3 px-4 py-3 bg-white/10 text-white rounded-xl shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] transition-all duration-300" href="#profile">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+                Profile
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-500 hover:text-zinc-300 hover:bg-white/5 transition-all duration-300" href="#education">
+<span class="material-symbols-outlined">school</span>
+                Education
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-500 hover:text-zinc-300 hover:bg-white/5 transition-all duration-300" href="#experience">
+<span class="material-symbols-outlined">work</span>
+                Experience
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-500 hover:text-zinc-300 hover:bg-white/5 transition-all duration-300" href="#skills">
+<span class="material-symbols-outlined">terminal</span>
+                Skills
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-500 hover:text-zinc-300 hover:bg-white/5 transition-all duration-300" href="#languages">
+<span class="material-symbols-outlined">translate</span>
+                Languages
+            </a>
+</nav>
+</aside>
+<main class="xl:ml-64 pt-24 pb-20 px-6 md:px-12 lg:px-20 max-w-7xl mx-auto">
+<!-- Hero Section / Personal Profile -->
+<section class="relative py-20 mb-16 bg-glow" id="profile">
+<div class="flex flex-col lg:flex-row gap-12 items-start">
+<div class="flex-1">
+<span class="text-tertiary font-label text-xs font-bold uppercase tracking-[0.2em] mb-4 block">Développeur Web &amp; Admin Réseau</span>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tighter leading-[0.95] mb-8">
+                        Marie-Gelase Marc <br/> <span class="text-gradient">GAUTHO</span>
+</h1>
+<div class="max-w-2xl text-on-surface-variant text-lg leading-relaxed space-y-4">
+<p>
+                            Expert passionné par l'architecture numérique, spécialisé dans l'administration système et réseau, le développement web moderne et la gestion de bases de données relationnelles.
+                        </p>
+<p>
+                            Mon approche combine rigueur technique et vision créative pour concevoir des infrastructures robustes et des interfaces web d'exception.
+                        </p>
+</div>
+</div>
+<div class="w-full lg:w-1/3 grid grid-cols-1 gap-4">
+<div class="glass-card p-6 rounded-xl border-l-4 border-primary">
+<p class="text-zinc-500 text-xs font-label uppercase mb-1">Localisation</p>
+<p class="font-headline font-semibold">Cotonou, Bénin</p>
+</div>
+<div class="glass-card p-6 rounded-xl border-l-4 border-secondary">
+<p class="text-zinc-500 text-xs font-label uppercase mb-1">Email</p>
+<p class="font-headline font-semibold">gelasegautho0@gmail.com</p>
+</div>
+<div class="glass-card p-6 rounded-xl border-l-4 border-tertiary">
+<p class="text-zinc-500 text-xs font-label uppercase mb-1">Statut</p>
+<p class="font-headline font-semibold text-tertiary">Disponible pour projets</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Diplômes & Formations - Bento Grid -->
+<section class="mb-32" id="education">
+<h2 class="text-3xl font-headline font-bold mb-12 flex items-center gap-4">
+<span class="h-px w-12 bg-primary"></span> Diplômes &amp; Formations
+            </h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Certif -->
+<div class="md:col-span-2 glass-card p-8 rounded-xl hover:bg-surface-container-highest transition-all group">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-4xl text-primary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold">2024</span>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-2">Certification en Web-Marketing</h3>
+<p class="text-on-surface-variant mb-4">Cotonou, Bénin</p>
+<div class="h-1 w-0 group-hover:w-full bg-primary transition-all duration-500"></div>
+</div>
+<!-- Licence -->
+<div class="glass-card p-8 rounded-xl hover:bg-surface-container-highest transition-all group">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-4xl text-secondary">terminal</span>
+<span class="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-xs font-bold">2023</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-2">Licence 2 Génie Logiciel</h3>
+<p class="text-on-surface-variant">Dakar, Sénégal</p>
+</div>
+<!-- Bac -->
+<div class="md:col-span-3 glass-card p-8 rounded-xl flex items-center justify-between hover:bg-surface-container-highest transition-all">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-3xl text-zinc-500">menu_book</span>
+<div>
+<h3 class="text-xl font-headline font-bold">Baccalauréat Série D</h3>
+<p class="text-zinc-500">Bénin • 2020 - 2021</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+<!-- Expériences Professionnelles - Timeline -->
+<section class="mb-32" id="experience">
+<h2 class="text-3xl font-headline font-bold mb-12 flex items-center gap-4">
+<span class="h-px w-12 bg-secondary"></span> Expériences
+            </h2>
+<div class="space-y-12 relative before:absolute before:left-0 md:before:left-1/2 before:top-0 before:h-full before:w-px before:bg-outline-variant/30 md:before:-translate-x-1/2">
+<!-- 63 Creatives -->
+<div class="relative flex flex-col md:flex-row items-center justify-between group">
+<div class="w-full md:w-[45%] mb-4 md:mb-0 order-2 md:order-1 text-right">
+<div class="glass-card p-8 rounded-xl hover:bg-surface-container-highest transition-all text-right inline-block w-full">
+<span class="text-primary font-label text-xs mb-2 block">2025 - 2026</span>
+<h3 class="text-xl font-headline font-bold mb-2">Dev Web @ 63 Créatives</h3>
+<p class="text-on-surface-variant text-sm mb-4">Developpeur Web sur le projet <span class="text-secondary">nativehotels.net</span>. Optimisation des performances et UI haut de gamme.</p>
+</div>
+</div>
+<div class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 w-3 h-3 bg-primary rounded-full shadow-[0_0_15px_rgba(176,162,255,0.8)] z-10 order-1 md:order-2"></div>
+<div class="w-full md:w-[45%] order-3"></div>
+</div>
+<!-- Plateformes Online -->
+<div class="relative flex flex-col md:flex-row items-center justify-between group">
+<div class="w-full md:w-[45%] order-1"></div>
+<div class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 w-3 h-3 bg-secondary rounded-full shadow-[0_0_15px_rgba(0,207,252,0.8)] z-10 order-2"></div>
+<div class="w-full md:w-[45%] mb-4 md:mb-0 order-3">
+<div class="glass-card p-8 rounded-xl hover:bg-surface-container-highest transition-all inline-block w-full">
+<span class="text-secondary font-label text-xs mb-2 block">2025</span>
+<h3 class="text-xl font-headline font-bold mb-2">Développeur Plateformes</h3>
+<p class="text-on-surface-variant text-sm mb-4">Architecture &amp; developpement &amp; déploiement : CarsChariow.com, style2style.shop. Stack: PHP/MySQL, Tailwind CSS, JS.</p>
+</div>
+</div>
+</div>
+<!-- OHO LES LUNETTES -->
+<div class="relative flex flex-col md:flex-row items-center justify-between group">
+<div class="w-full md:w-[45%] mb-4 md:mb-0 order-2 md:order-1 text-right">
+<div class="glass-card p-8 rounded-xl hover:bg-surface-container-highest transition-all text-right inline-block w-full">
+<span class="text-tertiary font-label text-xs mb-2 block">2024 - 2025</span>
+<h3 class="text-xl font-headline font-bold mb-2">Informaticien @ OHO LES LUNETTES</h3>
+<p class="text-on-surface-variant text-sm">Gestion du parc informatique, maintenance système et support technique.</p>
+</div>
+</div>
+<div class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 w-3 h-3 bg-tertiary rounded-full shadow-[0_0_15px_rgba(255,110,132,0.8)] z-10 order-1 md:order-2"></div>
+<div class="w-full md:w-[45%] order-3"></div>
+</div>
+<!-- IFAN -->
+<div class="relative flex flex-col md:flex-row items-center justify-between group">
+<div class="w-full md:w-[45%] order-1"></div>
+<div class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 w-3 h-3 bg-zinc-500 rounded-full z-10 order-2"></div>
+<div class="w-full md:w-[45%] mb-4 md:mb-0 order-3">
+<div class="glass-card p-8 rounded-xl hover:bg-surface-container-highest transition-all inline-block w-full">
+<span class="text-zinc-500 font-label text-xs mb-2 block">2023</span>
+<h3 class="text-xl font-headline font-bold mb-2">Stagiaire Informatique @ IFAN</h3>
+<p class="text-on-surface-variant text-sm">Nous avons monté le premier prototype du site de gestion des ressources linguistiques du SÉNÉGAL.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Compétences & Outils -->
+<section class="mb-32" id="skills">
+<h2 class="text-3xl font-headline font-bold mb-12 flex items-center gap-4">
+<span class="h-px w-12 bg-primary"></span> Compétences Clés
+            </h2>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+<div class="surface-container p-6 rounded-lg flex flex-col items-center justify-center gap-3 border-t border-white/5 hover:bg-surface-container-high transition-colors text-center group">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">code</span>
+<span class="font-label text-sm font-semibold">Programmation Web</span>
+</div>
+<div class="surface-container p-6 rounded-lg flex flex-col items-center justify-center gap-3 border-t border-white/5 hover:bg-surface-container-high transition-colors text-center group">
+<span class="material-symbols-outlined text-secondary text-3xl group-hover:scale-110 transition-transform">lan</span>
+<span class="font-label text-sm font-semibold">Admin Réseau</span>
+</div>
+<div class="surface-container p-6 rounded-lg flex flex-col items-center justify-center gap-3 border-t border-white/5 hover:bg-surface-container-high transition-colors text-center group">
+<span class="material-symbols-outlined text-tertiary text-3xl group-hover:scale-110 transition-transform">security</span>
+<span class="font-label text-sm font-semibold">Sécurité Info</span>
+</div>
+<div class="surface-container p-6 rounded-lg flex flex-col items-center justify-center gap-3 border-t border-white/5 hover:bg-surface-container-high transition-colors text-center group">
+<span class="material-symbols-outlined text-zinc-400 text-3xl group-hover:scale-110 transition-transform">build</span>
+<span class="font-label text-sm font-semibold">Maintenance</span>
+</div>
+<div class="surface-container p-6 rounded-lg flex flex-col items-center justify-center gap-3 border-t border-white/5 hover:bg-surface-container-high transition-colors text-center group">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">description</span>
+<span class="font-label text-sm font-semibold">Outils Office</span>
+</div>
+<div class="surface-container p-6 rounded-lg flex flex-col items-center justify-center gap-3 border-t border-white/5 hover:bg-surface-container-high transition-colors text-center group">
+<span class="material-symbols-outlined text-secondary text-3xl group-hover:scale-110 transition-transform">groups</span>
+<span class="font-label text-sm font-semibold">Travail d'équipe</span>
+</div>
+<div class="surface-container p-6 rounded-lg flex flex-col items-center justify-center gap-3 border-t border-white/5 hover:bg-surface-container-high transition-colors text-center group">
+<span class="material-symbols-outlined text-tertiary text-3xl group-hover:scale-110 transition-transform">database</span>
+<span class="font-label text-sm font-semibold">SQL / PHP</span>
+</div>
+<div class="surface-container p-6 rounded-lg flex flex-col items-center justify-center gap-3 border-t border-white/5 hover:bg-surface-container-high transition-colors text-center group">
+<span class="material-symbols-outlined text-zinc-400 text-3xl group-hover:scale-110 transition-transform">palette</span>
+<span class="font-label text-sm font-semibold">Tailwind CSS</span>
+</div>
+</div>
+</section>
+<!-- Langues & Contact -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-32" id="languages">
+<div class="glass-card p-10 rounded-xl">
+<h3 class="text-2xl font-headline font-bold mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">language</span> Langues
+                </h3>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-semibold">Français</span>
+<span class="text-primary text-sm">Très Bien</span>
+</div>
+<div class="w-full h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="w-full h-full bg-primary"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-semibold">Anglais</span>
+<span class="text-secondary text-sm">Intermédiaire</span>
+</div>
+<div class="w-full h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="w-3/4 h-full bg-secondary"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="glass-card p-10 rounded-xl relative overflow-hidden group" id="contact">
+<div class="absolute -right-10 -bottom-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl group-hover:bg-primary/20 transition-all"></div>
+<h3 class="text-2xl font-headline font-bold mb-8">Contactez-moi</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4 text-on-surface-variant hover:text-white transition-colors">
+<span class="material-symbols-outlined text-secondary">mail</span>
+<span>gelasegauthog0@email.com</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant hover:text-white transition-colors">
+<span class="material-symbols-outlined text-secondary">call</span>
+<span>+229 01 91 24 14 81</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant hover:text-white transition-colors">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<span>Cotonou, Littoral, Bénin</span>
+</div>
+</div>
+
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 border-t border-zinc-800/30 bg-zinc-950 mb-6">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="text-lg font-black text-zinc-200 font-headline">Gelase GAUTHO</div>
+
+<div class="font-inter text-xs tracking-widest uppercase text-zinc-500">© 2026 Dev Web. Expertise supérieure.</div>
+</div>
+</footer>
+<!-- Bottom Nav for Mobile -->
+<nav class="md:hidden fixed bottom-0 w-full bg-zinc-950/80 backdrop-blur-xl border-t border-white/5 flex justify-around items-center py-4 z-50">
+<a class="flex flex-col items-center gap-1 text-primary" href="#profile">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px]">Profil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-500" href="#experience">
+<span class="material-symbols-outlined">work</span>
+<span class="text-[10px]">Exp</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-500" href="#skills">
+<span class="material-symbols-outlined">terminal</span>
+<span class="text-[10px]">Skills</span>
+</a>
+</nav>
+</body></html>

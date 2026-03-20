@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;800&amp;family=Inter:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error": "#ff6e84",
+              "surface": "#0e0e0f",
+              "on-error-container": "#ffb2b9",
+              "secondary-fixed": "#80deff",
+              "tertiary-container": "#fb2a60",
+              "tertiary-fixed": "#ff909e",
+              "inverse-on-surface": "#565556",
+              "on-primary-container": "#220076",
+              "outline": "#767576",
+              "surface-container-highest": "#262627",
+              "primary": "#b0a2ff",
+              "on-secondary-fixed-variant": "#00586d",
+              "secondary-fixed-dim": "#37d4ff",
+              "primary-fixed-dim": "#9581ff",
+              "outline-variant": "#484849",
+              "surface-variant": "#262627",
+              "error-dim": "#d73357",
+              "tertiary-dim": "#e51152",
+              "on-tertiary": "#480013",
+              "surface-dim": "#0e0e0f",
+              "error-container": "#a70138",
+              "on-tertiary-container": "#000000",
+              "on-surface-variant": "#adaaab",
+              "on-secondary-container": "#eef9ff",
+              "surface-container-low": "#131314",
+              "surface-container-lowest": "#000000",
+              "on-background": "#ffffff",
+              "surface-container": "#1a191b",
+              "on-primary": "#2d0096",
+              "on-secondary": "#004050",
+              "inverse-surface": "#fcf8f9",
+              "surface-container-high": "#201f21",
+              "on-tertiary-fixed": "#39000e",
+              "primary-fixed": "#a292ff",
+              "inverse-primary": "#5e30fb",
+              "on-secondary-fixed": "#003a48",
+              "secondary-container": "#00677f",
+              "on-error": "#490013",
+              "surface-bright": "#2c2c2d",
+              "on-tertiary-fixed-variant": "#780026",
+              "secondary": "#00cffc",
+              "on-primary-fixed": "#000000",
+              "secondary-dim": "#00c0ea",
+              "primary-dim": "#7556ff",
+              "background": "#0e0e0f",
+              "on-primary-fixed-variant": "#2b0090",
+              "on-surface": "#ffffff",
+              "tertiary": "#ff6e84",
+              "tertiary-fixed-dim": "#ff788c",
+              "primary-container": "#a292ff",
+              "surface-tint": "#b0a2ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(26, 25, 27, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(176, 162, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+
+<!-- Logo -->
+<div class="text-xl font-bold tracking-tighter text-zinc-100 font-headline uppercase">
+Gelase GAUTHO
+</div>
+
+<!-- Menu Desktop -->
+<div class="hidden md:flex items-center gap-10 font-manrope tracking-tight text-sm font-medium uppercase">
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./index.html">Accueil</a>
+<a class="text-indigo-400 font-bold border-b border-indigo-500/50 pb-1" href="#">Projets</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./experience.html">Expérience</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./contact.html">Contact</a>
+</div>
+
+<!-- CV + Hamburger -->
+<div class="flex items-center gap-4">
+
+<a href="./cv.html">
+<button class="bg-primary-dim text-on-primary font-bold px-6 py-2 rounded-md scale-95 active:scale-90 transition-transform">
+CV
+</button>
+</a>
+
+<!-- Hamburger -->
+<button id="menu-btn" class="md:hidden text-zinc-100 focus:outline-none">
+
+<svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+d="M4 6h16M4 12h16M4 18h16"/>
+
+</svg>
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden flex flex-col items-center gap-6 pb-6 text-sm uppercase font-medium bg-zinc-950/95">
+
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./index.html">Accueil</a>
+<a class="text-indigo-400 font-bold" href="#">Projets</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./experience.html">Expérience</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./contact.html">Contact</a>
+
+</div>
+
+</nav>
+
+<script>
+
+const btn = document.getElementById("menu-btn");
+const menu = document.getElementById("mobile-menu");
+
+btn.addEventListener("click", () => {
+menu.classList.toggle("hidden");
+});
+
+</script>
+<main class="pt-32 pb-20 px-8 max-w-7xl mx-auto">
+<!-- Header Section -->
+<header class="mb-24 flex flex-col md:flex-row justify-between items-end gap-8">
+<div class="max-w-2xl">
+<span class="text-tertiary font-label text-xs tracking-[0.2em] uppercase font-bold mb-4 block">Travaux Sélectionnés</span>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tighter text-zinc-100 leading-none">Manifestations <br/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Numériques</span></h1>
+</div>
+<p class="text-on-surface-variant max-w-xs font-body text-sm leading-relaxed mb-2">Une sélection d'interfaces haute performance et de solutions architecturales robustes conçues pour le web moderne.</p>
+</header>
+<!-- Projects Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Large Project Card -->
+<div class="md:col-span-8 group relative overflow-hidden bg-surface-container-low rounded-xl h-[500px] transition-all duration-500 hover:bg-surface-container-highest">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent z-10"></div>
+<img alt="Project Visualization" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Abstract vibrant neon fluid patterns and lines" src="./IMG_0766-Panorama.avif"/>
+<div class="absolute inset-0 p-10 z-20 flex flex-col justify-end">
+<div class="flex flex-wrap gap-2 mb-4 opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+<span class="px-3 py-1 bg-white/10 backdrop-blur-md rounded-full text-[10px] uppercase tracking-widest font-bold text-secondary">html css</span>
+<span class="px-3 py-1 bg-white/10 backdrop-blur-md rounded-full text-[10px] uppercase tracking-widest font-bold text-secondary">java script</span>
+<span class="px-3 py-1 bg-white/10 backdrop-blur-md rounded-full text-[10px] uppercase tracking-widest font-bold text-secondary">Php sql</span>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<h3 class="text-3xl font-headline font-bold text-white mb-2">Native Hotels</h3>
+<p class="text-zinc-300 font-body text-sm max-w-md ">Site web premium de Native Hotels Ouidah, une experience utilisateur unique avec une immersion totale dans l'esprit Native.</p>
+</div>
+<a class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-primary hover:border-primary transition-all duration-300" href="https://nativehotels.net">
+<span class="material-symbols-outlined text-white text-xl">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+
+<!-- Wide Card -->
+<div class="md:col-span-5 group relative overflow-hidden bg-surface-container-low rounded-xl h-[400px] transition-all duration-500">
+<div class="absolute inset-0 bg-primary/5 group-hover:bg-primary/10 transition-colors"></div>
+<div class="relative h-full p-10 flex flex-col justify-between z-10">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-4xl text-secondary">cloud_sync</span>
+<div class="text-right">
+<span class="text-tertiary font-label text-[10px] uppercase font-bold tracking-widest px-2 py-1 bg-tertiary/10 rounded">Outil Interne</span>
+</div>
+</div>
+<div>
+<h3 class="text-3xl font-headline font-extrabold text-white mb-3">Saas de suivie clientèle d'entreprise</h3>
+<p class="text-zinc-400 font-body text-sm leading-relaxed mb-6 max-w-xs">Plateforme personnalisée pour la gestion des clients pour entreprise développé en interne mais pouvant être adapté pour autres entreprises.</p>
+<div class="flex gap-4">
+<span class="text-zinc-500 text-xs font-mono">/ Google sheet</span>
+<span class="text-zinc-500 text-xs font-mono">/ scritp</span>
+
+</div>
+</div>
+</div>
+</div>
+<!-- Content Card (No Image) -->
+<div class="md:col-span-7 group relative overflow-hidden bg-surface-container rounded-xl h-[400px] transition-all duration-500 flex items-center justify-center border-t border-white/5 shadow-2xl">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,_rgba(176,162,255,0.05)_0%,_transparent_70%)]"></div>
+<div class="text-center px-12 z-10">
+<h3 class="text-4xl font-headline font-black text-white mb-6 tracking-tight">Intégrité Systémique. <br/> Performance avant tout.</h3>
+<p class="text-zinc-400 font-body text-base max-w-lg mx-auto leading-relaxed">Ma philosophie est simple : un code propre est un atout, mais l'expérience utilisateur est le produit.</p>
+
+<a href ="./contact.html">
+<button class="mt-8 px-8 py-3 bg-zinc-100 text-zinc-950 rounded-md font-manrope font-bold text-xs uppercase tracking-widest hover:bg-secondary hover:text-white transition-all">Commander votre Saas</button>
+</a>
+
+</div>
+</div>
+
+<!-- Medium Project Card -->
+<div class="md:col-span-8 group relative overflow-hidden bg-surface-container-low rounded-xl h-[600px] transition-all duration-500">
+<div class="absolute inset-0 bg-gradient-to-r from-zinc-950 via-zinc-950/40 to-transparent z-10"></div>
+<img alt="Abstract Space Tech" class="absolute inset-0 w-full h-full object-cover" data-alt="Blue glowing planet and network of data dots in space" src="./Back.jpg"/>
+<div class="absolute inset-0 p-16 z-20 flex flex-col justify-center max-w-md">
+<h3 class="text-5xl font-headline font-extrabold text-white mb-6">Style2Style</h3>
+<p class="text-zinc-300 font-body text-sm leading-relaxed mb-8"> style2style.shop est une plateforme de vente et de
+shopping en ligne au Benin, permettant aux vendeurs d'articles de mode ( vêtements,
+produits de beauté, accessoires) de mettre leurs produits en vente sur ma plateforme.</p>
+<div class="flex gap-4">
+    <a href="https://style2style.shop">
+<button class="px-6 py-2 border border-white/20 rounded-md text-[10px] font-bold uppercase tracking-widest text-white hover:bg-white hover:text-black transition-colors">Voir le site</button>
+</a>
+</div>
+</div>
+</div>
+
+
+
+
+<!-- Medium Project Card -->
+<div class="md:col-span-8 group relative overflow-hidden bg-surface-container-low rounded-xl h-[600px] transition-all duration-500">
+<div class="absolute inset-0 bg-gradient-to-r from-zinc-950 via-zinc-950/40 to-transparent z-10"></div>
+<img alt="Abstract Space Tech" class="absolute inset-0 w-full h-full object-cover" data-alt="Blue glowing planet and network of data dots in space" src="./back2.JPG"/>
+<div class="absolute inset-0 p-16 z-20 flex flex-col justify-center max-w-md">
+<h3 class="text-5xl font-headline font-extrabold text-white mb-6">CarsChariow</h3>
+<p class="text-zinc-300 font-body text-sm leading-relaxed mb-8">CarsChariow.com est une plateforme qui permet
+aux gens de facilement trouver des voitures d'occasion et neuves a acheter, nous
+sommes en partenariat avec des parcs automobiles et la gestion de la plateforme est
+complètement centralisée. </p>
+<div class="flex gap-4">
+<a href="https://carschariow.com">
+<button class="px-6 py-2 border border-white/20 rounded-md text-[10px] font-bold uppercase tracking-widest text-white hover:bg-white hover:text-black transition-colors">Voir le site</button>
+</a>
+</div>
+</div>
+</div>
+
+
+
+
+
+</section>
+<!-- Call to Action -->
+<div class="mt-32 text-center py-20 bg-surface-container-low rounded-xl relative overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-96 bg-primary/10 blur-[100px] rounded-full"></div>
+<h2 class="text-4xl font-headline font-bold text-white mb-4">Un projet en tête ?</h2>
+<p class="text-on-surface-variant max-w-lg mx-auto font-body mb-8">Je suis actuellement disponible pour des opportunités en freelance et en remote </p>
+<a class="inline-flex items-center gap-4 text-primary font-headline text-lg font-bold group" href="./contact.html">Bâtissons quelque chose d'extraordinaire <span class="material-symbols-outlined p-2 border border-primary/20 rounded-full group-hover:bg-primary group-hover:text-black transition-all">north_east</span></a>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 border-t border-zinc-800/30 bg-zinc-950">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="text-lg font-black text-zinc-200 font-headline">Gelase GAUTHO</div>
+
+<div class="font-inter text-xs tracking-widest uppercase text-zinc-500">© 2026 Dev Web. Expertise supérieure.</div>
+</div>
+</footer>
+</body></html>

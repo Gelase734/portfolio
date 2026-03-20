@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error": "#ff6e84",
+              "surface": "#0e0e0f",
+              "on-error-container": "#ffb2b9",
+              "secondary-fixed": "#80deff",
+              "tertiary-container": "#fb2a60",
+              "tertiary-fixed": "#ff909e",
+              "inverse-on-surface": "#565556",
+              "on-primary-container": "#220076",
+              "outline": "#767576",
+              "surface-container-highest": "#262627",
+              "primary": "#b0a2ff",
+              "on-secondary-fixed-variant": "#00586d",
+              "secondary-fixed-dim": "#37d4ff",
+              "primary-fixed-dim": "#9581ff",
+              "outline-variant": "#484849",
+              "surface-variant": "#262627",
+              "error-dim": "#d73357",
+              "tertiary-dim": "#e51152",
+              "on-tertiary": "#480013",
+              "surface-dim": "#0e0e0f",
+              "error-container": "#a70138",
+              "on-tertiary-container": "#000000",
+              "on-surface-variant": "#adaaab",
+              "on-secondary-container": "#eef9ff",
+              "surface-container-low": "#131314",
+              "surface-container-lowest": "#000000",
+              "on-background": "#ffffff",
+              "surface-container": "#1a191b",
+              "on-primary": "#2d0096",
+              "on-secondary": "#004050",
+              "inverse-surface": "#fcf8f9",
+              "surface-container-high": "#201f21",
+              "on-tertiary-fixed": "#39000e",
+              "primary-fixed": "#a292ff",
+              "inverse-primary": "#5e30fb",
+              "on-secondary-fixed": "#003a48",
+              "secondary-container": "#00677f",
+              "on-error": "#490013",
+              "surface-bright": "#2c2c2d",
+              "on-tertiary-fixed-variant": "#780026",
+              "secondary": "#00cffc",
+              "on-primary-fixed": "#000000",
+              "secondary-dim": "#00c0ea",
+              "primary-dim": "#7556ff",
+              "background": "#0e0e0f",
+              "on-primary-fixed-variant": "#2b0090",
+              "on-surface": "#ffffff",
+              "tertiary": "#ff6e84",
+              "tertiary-fixed-dim": "#ff788c",
+              "primary-container": "#a292ff",
+              "surface-tint": "#b0a2ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(26, 25, 27, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-glow {
+            text-shadow: 0 0 30px rgba(176, 162, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 selection:text-primary overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+
+<!-- Logo -->
+<div class="text-xl font-bold tracking-tighter text-zinc-100 font-headline uppercase">
+Gelase GAUTHO
+</div>
+
+<!-- Menu Desktop -->
+<div class="hidden md:flex items-center gap-10 font-manrope tracking-tight text-sm font-medium uppercase">
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./index.html">Accueil</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./projets.html">Projets</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./experience.html">Expérience</a>
+<a class="text-indigo-400 font-bold border-b border-indigo-500/50 pb-1" href="#">Contact</a>
+</div>
+
+<!-- CV + Hamburger -->
+<div class="flex items-center gap-4">
+
+<a href="./cv.html">
+<button class="bg-primary-dim text-on-primary font-bold px-6 py-2 rounded-md scale-95 active:scale-90 transition-transform">
+CV
+</button>
+</a>
+
+<!-- Hamburger -->
+<button id="menu-btn" class="md:hidden text-zinc-100 focus:outline-none">
+
+<svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+d="M4 6h16M4 12h16M4 18h16"/>
+
+</svg>
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden flex flex-col items-center gap-6 pb-6 text-sm uppercase font-medium bg-zinc-950/95">
+
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./index.html">Accueil</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./projets.html">Projets</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./experience.html">Expérience</a>
+<a class="text-indigo-400 font-bold" href="#">Contact</a>
+
+</div>
+
+</nav>
+
+<script>
+
+const btn = document.getElementById("menu-btn");
+const menu = document.getElementById("mobile-menu");
+
+btn.addEventListener("click", () => {
+menu.classList.toggle("hidden");
+});
+
+</script>
+<main class="min-h-screen pt-32 pb-24 px-8 relative">
+<!-- Background Ambient Glow -->
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 blur-[120px] rounded-full -z-10"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary/10 blur-[120px] rounded-full -z-10"></div>
+<div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-16 items-start">
+<!-- Left Column: Content & Identity -->
+<div class="lg:col-span-5 space-y-12">
+<div class="space-y-4">
+<span class="text-tertiary font-label text-xs font-bold tracking-[0.2em] uppercase">Statut : Disponible pour de nouvelles opportunités</span>
+<h1 class="text-6xl md:text-7xl font-headline font-extrabold tracking-tighter leading-[0.9] text-glow">Bâtissons des <br/> <span class="text-secondary">espaces</span> <br/> numériques porteurs de sens.</h1>
+</div>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-md">Je crois que le code est l'architecture du monde moderne. Si vous cherchez un partenaire pour transformer des problèmes complexes en logiciels élégants, je ne suis qu'à un message de distance.</p>
+<div class="space-y-8 pt-4">
+<div class="flex flex-col gap-6">
+
+<div class="group flex items-center gap-4 text-on-surface hover:text-secondary transition-colors duration-300" >
+<span class="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container-high group-hover:bg-secondary/10 transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="alternate_email">alternate_email</span>
+</span>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">M'écrire</span>
+<span class="text-sm font-medium">gelasegautho0@gmail.com</span>
+</div>
+</div>
+
+<a class="group flex items-center gap-4 text-on-surface hover:text-secondary transition-colors duration-300" href="tel:+2290191241481">
+<span class="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container-high group-hover:bg-secondary/10 transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="code">phone</span>
+</span>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Appel et whatsapp</span>
+<span class="text-sm font-medium">+229 01 91 24 14 81</span>
+</div>
+</a>
+</div>
+</div>
+<!-- Subtle Decorative Terminal Snippet -->
+<div class="hidden lg:block bg-surface-container-lowest/60 border border-outline-variant/10 rounded-xl p-6 font-mono text-xs text-on-surface-variant space-y-2 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-2">
+<span class="flex gap-1.5">
+<span class="w-2 h-2 rounded-full bg-error/40"></span>
+<span class="w-2 h-2 rounded-full bg-tertiary/40"></span>
+<span class="w-2 h-2 rounded-full bg-secondary/40"></span>
+</span>
+</div>
+<div class="text-primary-dim">const <span class="text-on-surface">availability</span> = <span class="text-secondary">true</span>;</div>
+<div><span class="text-primary-dim">const</span> <span class="text-on-surface">contact</span> = () =&gt; {</div>
+<div class="pl-4">console.<span class="text-secondary-fixed-dim">log</span>(<span class="text-tertiary-fixed-dim">"Opening port for collaboration..."</span>);</div>
+<div>};</div>
+<div class="absolute -bottom-8 -right-8 w-24 h-24 bg-primary/5 blur-2xl"></div>
+</div>
+</div>
+<!-- Right Column: Glassmorphic Form -->
+<div class="lg:col-span-7">
+<div class="glass-card rounded-xl p-10 lg:p-14 shadow-[0_20px_40px_rgba(0,0,0,0.4)] border-t border-outline/20">
+
+<form id="contactForm" class="space-y-12">
+
+<div class="grid md:grid-cols-2 gap-12">
+
+<div class="relative group">
+<input class="peer block w-full bg-transparent border-0 border-b border-outline-variant/30 py-4 px-0 focus:ring-0 focus:border-secondary transition-colors placeholder-transparent text-on-surface" id="name" placeholder=" " required type="text"/>
+<label class="absolute left-0 top-4 text-on-surface-variant/60 uppercase text-[10px] font-bold tracking-widest transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-4 peer-focus:-top-4 peer-focus:text-secondary" for="name">
+Nom Complet
+</label>
+</div>
+
+<div class="relative group">
+<input class="peer block w-full bg-transparent border-0 border-b border-outline-variant/30 py-4 px-0 focus:ring-0 focus:border-secondary transition-colors placeholder-transparent text-on-surface" id="email" placeholder=" " required type="email"/>
+<label class="absolute left-0 top-4 text-on-surface-variant/60 uppercase text-[10px] font-bold tracking-widest transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-4 peer-focus:-top-4 peer-focus:text-secondary" for="email">
+Adresse E-mail
+</label>
+</div>
+
+</div>
+
+<div class="relative group">
+<input class="peer block w-full bg-transparent border-0 border-b border-outline-variant/30 py-4 px-0 focus:ring-0 focus:border-secondary transition-colors placeholder-transparent text-on-surface" id="subject" placeholder=" " type="text"/>
+<label class="absolute left-0 top-4 text-on-surface-variant/60 uppercase text-[10px] font-bold tracking-widest transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-4 peer-focus:-top-4 peer-focus:text-secondary" for="subject">
+Sujet
+</label>
+</div>
+
+<div class="relative group">
+<textarea class="peer block w-full bg-transparent border-0 border-b border-outline-variant/30 py-4 px-0 focus:ring-0 focus:border-secondary transition-colors placeholder-transparent text-on-surface resize-none" id="message" placeholder=" " required rows="4"></textarea>
+<label class="absolute left-0 top-4 text-on-surface-variant/60 uppercase text-[10px] font-bold tracking-widest transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-4 peer-focus:-top-4 peer-focus:text-secondary" for="message">
+Votre Message
+</label>
+</div>
+
+<div class="pt-6">
+<button class="w-full md:w-auto px-12 py-5 bg-gradient-to-r from-primary-dim to-secondary-dim rounded-md font-headline font-bold text-xs uppercase tracking-[0.2em] text-on-primary-fixed hover:opacity-90 active:scale-95 transition-all shadow-xl shadow-primary/20" type="submit">
+Envoyer le Message
+</button>
+</div>
+
+</form>
+
+</div>
+</div>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+e.preventDefault();
+
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+let subject = document.getElementById("subject").value;
+let message = document.getElementById("message").value;
+
+let phone = "2290191241481"; 
+
+let text =
+"Je vous contact depuis votre portfolio:%0A%0A" +
+"Nom: " + name + "%0A" +
+"Email: " + email + "%0A" +
+"Sujet: " + subject + "%0A" +
+"Message: " + message;
+
+let url = "https://wa.me/" + phone + "?text=" + text;
+
+window.open(url, "_blank");
+
+});
+
+</script>
+
+
+
+
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 border-t border-zinc-800/30 bg-zinc-950">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="text-lg font-black text-zinc-200 font-headline">Gelase GAUTHO</div>
+
+<div class="font-inter text-xs tracking-widest uppercase text-zinc-500">© 2026 Dev Web. Expertise supérieure.</div>
+</div>
+</footer>
+</body></html>

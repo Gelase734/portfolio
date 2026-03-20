@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Expérience | Marie-Gelase Marc GAUTHO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;500;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error": "#ff6e84",
+              "surface": "#0e0e0f",
+              "on-error-container": "#ffb2b9",
+              "secondary-fixed": "#80deff",
+              "tertiary-container": "#fb2a60",
+              "tertiary-fixed": "#ff909e",
+              "inverse-on-surface": "#565556",
+              "on-primary-container": "#220076",
+              "outline": "#767576",
+              "surface-container-highest": "#262627",
+              "primary": "#b0a2ff",
+              "on-secondary-fixed-variant": "#00586d",
+              "secondary-fixed-dim": "#37d4ff",
+              "primary-fixed-dim": "#9581ff",
+              "outline-variant": "#484849",
+              "surface-variant": "#262627",
+              "error-dim": "#d73357",
+              "tertiary-dim": "#e51152",
+              "on-tertiary": "#480013",
+              "surface-dim": "#0e0e0f",
+              "error-container": "#a70138",
+              "on-tertiary-container": "#000000",
+              "on-surface-variant": "#adaaab",
+              "on-secondary-container": "#eef9ff",
+              "surface-container-low": "#131314",
+              "surface-container-lowest": "#000000",
+              "on-background": "#ffffff",
+              "surface-container": "#1a191b",
+              "on-primary": "#2d0096",
+              "on-secondary": "#004050",
+              "inverse-surface": "#fcf8f9",
+              "surface-container-high": "#201f21",
+              "on-tertiary-fixed": "#39000e",
+              "primary-fixed": "#a292ff",
+              "inverse-primary": "#5e30fb",
+              "on-secondary-fixed": "#003a48",
+              "secondary-container": "#00677f",
+              "on-error": "#490013",
+              "surface-bright": "#2c2c2d",
+              "on-tertiary-fixed-variant": "#780026",
+              "secondary": "#00cffc",
+              "on-primary-fixed": "#000000",
+              "secondary-dim": "#00c0ea",
+              "primary-dim": "#7556ff",
+              "background": "#0e0e0f",
+              "on-primary-fixed-variant": "#2b0090",
+              "on-surface": "#ffffff",
+              "tertiary": "#ff6e84",
+              "tertiary-fixed-dim": "#ff788c",
+              "primary-container": "#a292ff",
+              "surface-tint": "#b0a2ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(26, 25, 27, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .glow-subtle {
+            box-shadow: 0 0 40px -10px rgba(176, 162, 255, 0.15);
+        }
+        .timeline-line {
+            background: linear-gradient(180deg, transparent 0%, #484849 15%, #484849 85%, transparent 100%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+
+<!-- Logo -->
+<div class="text-xl font-bold tracking-tighter text-zinc-100 font-headline uppercase">
+Gelase GAUTHO
+</div>
+
+<!-- Menu Desktop -->
+<div class="hidden md:flex items-center gap-10 font-manrope tracking-tight text-sm font-medium uppercase">
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./index.html">Accueil</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./projets.html">Projets</a>
+<a class="text-indigo-400 font-bold border-b border-indigo-500/50 pb-1" href="#">Expérience</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./contact.html">Contact</a>
+</div>
+
+<!-- CV + Hamburger -->
+<div class="flex items-center gap-4">
+
+<a href="./cv.html">
+<button class="bg-primary-dim text-on-primary font-bold px-6 py-2 rounded-md scale-95 active:scale-90 transition-transform">
+CV
+</button>
+</a>
+
+<!-- Hamburger -->
+<button id="menu-btn" class="md:hidden text-zinc-100 focus:outline-none">
+
+<svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+d="M4 6h16M4 12h16M4 18h16"/>
+
+</svg>
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden flex flex-col items-center gap-6 pb-6 text-sm uppercase font-medium bg-zinc-950/95  ">
+
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./index.html">Accueil</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./projets.html">Projets</a>
+<a class="text-indigo-400 font-bold" href="#">Expérience</a>
+<a class="text-zinc-400 hover:text-zinc-100 transition-colors" href="./contact.html">Contact</a>
+
+</div>
+
+</nav>
+
+<script>
+
+const btn = document.getElementById("menu-btn");
+const menu = document.getElementById("mobile-menu");
+
+btn.addEventListener("click", () => {
+menu.classList.toggle("hidden");
+});
+
+</script>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Header Section -->
+<header class="mb-20 md:mb-32 flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+<div class="flex-1">
+<div class="inline-block px-3 py-1 mb-6 border border-outline-variant/30 rounded-full">
+<span class="text-tertiary font-label text-[10px] uppercase tracking-[0.2em] font-bold">Chronologie des Travaux</span>
+</div>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter leading-none mb-8">Le <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Futur</span> est dans le Numérique</h1>
+<p class="max-w-2xl text-on-surface-variant text-lg font-light leading-relaxed">Fortement immergé dans le monde digital, je possède une expertise avérée en administration réseau d'entreprise, en développement de sites web et en gestion de bases de données.</p>
+</div>
+<div class="relative flex-shrink-0 group">
+<div class="absolute -inset-4 bg-gradient-to-tr from-primary/20 to-secondary/20 blur-2xl rounded-full opacity-50 group-hover:opacity-100 transition duration-1000"></div>
+<div class="relative w-64 h-64 md:w-80 md:h-80 overflow-hidden rounded-2xl border border-white/10 glass-panel shadow-2xl">
+<img alt="Marie-Gelase Marc GAUTHO" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100" src="./IMG_2105.jpeg"/>
+</div>
+<div class="absolute -bottom-4 -right-4 w-24 h-24 bg-surface-container-high border border-white/5 rounded-xl p-3 flex flex-col justify-center items-center shadow-xl backdrop-blur-md">
+<span class="material-symbols-outlined text-secondary text-3xl">verified</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter mt-1">Expert IT  </br> Dev web </span>
+</div>
+</div>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Timeline Section -->
+<section class="lg:col-span-8 relative">
+<div class="absolute left-0 top-0 w-px h-full timeline-line ml-4 md:ml-0"></div>
+<!-- Role 01 -->
+<div class="relative pl-12 md:pl-16 mb-20 group">
+<div class="absolute left-2.5 md:-left-1.5 top-0 w-3 h-3 rounded-full bg-secondary shadow-[0_0_15px_rgba(0,207,252,0.6)] z-10"></div>
+<div class="flex flex-col md:flex-row md:items-baseline justify-between mb-4">
+<div>
+<h3 class="font-headline text-2xl font-bold tracking-tight text-on-surface">Dev Web</h3>
+<p class="text-secondary font-medium tracking-wide">63 Créatives • <span class="text-on-surface-variant font-normal">Cotonou</span></p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-outline mt-2 md:mt-0">Nov 2025 — Jan 2026</span>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl glow-subtle transition-all duration-500 hover:bg-surface-container-highest group-hover:-translate-y-1">
+<ul class="space-y-4 text-on-surface-variant leading-relaxed font-light">
+<li class="flex gap-3"><span class="text-primary mt-1.5"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">circle</span></span> Développement du site web <a class="text-primary hover:underline" href="https://nativehotels.net">nativehotels.net</a> pour l'hôtel NATIVE HOTELS de Ouidah.</li>
+<li class="flex gap-3"><span class="text-primary mt-1.5"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">circle</span></span> Travail effectué en remote en collaboration avec une équipe pluridisciplinaire (Designer UX, photographe, graphistes).</li>
+</ul>
+</div>
+</div>
+<!-- Role 02 -->
+<div class="relative pl-12 md:pl-16 mb-20 group">
+<div class="absolute left-2.5 md:-left-1.5 top-0 w-3 h-3 rounded-full bg-outline-variant z-10"></div>
+<div class="flex flex-col md:flex-row md:items-baseline justify-between mb-4">
+<div>
+<h3 class="font-headline text-2xl font-bold tracking-tight text-on-surface">Informaticien</h3>
+<p class="text-secondary font-medium tracking-wide">OHO LES LUNETTES • <span class="text-on-surface-variant font-normal">Cotonou</span></p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-outline mt-2 md:mt-0">Juin 2024 — Oct 2025</span>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl transition-all duration-500 hover:bg-surface-container-highest group-hover:-translate-y-1">
+<ul class="space-y-4 text-on-surface-variant leading-relaxed font-light">
+<li class="flex gap-3"><span class="text-primary mt-1.5"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">circle</span></span> Gestion complète du réseau informatique et maintenance des équipements de l'entreprise.</li>
+<li class="flex gap-3"><span class="text-primary mt-1.5"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">circle</span></span> Mise à jour et maintenance du site web et suivi des plateformes de gestion des ventes.</li>
+<li class="flex gap-3"><span class="text-primary mt-1.5"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">circle</span></span> Assistance technique aux utilisateurs et transition vers le poste de responsable IT en Janvier 2025.</li>
+</ul>
+</div>
+</div>
+<!-- Role 03 -->
+<div class="relative pl-12 md:pl-16 mb-20 group">
+<div class="absolute left-2.5 md:-left-1.5 top-0 w-3 h-3 rounded-full bg-outline-variant z-10"></div>
+<div class="flex flex-col md:flex-row md:items-baseline justify-between mb-4">
+<div>
+<h3 class="font-headline text-2xl font-bold tracking-tight text-on-surface">Développeur Plateforme en ligne</h3>
+<p class="text-secondary font-medium tracking-wide">Projets Indépendants • <span class="text-on-surface-variant font-normal">Bénin</span></p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-outline mt-2 md:mt-0">2025</span>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl transition-all duration-500 hover:bg-surface-container-highest group-hover:-translate-y-1">
+<ul class="space-y-4 text-on-surface-variant leading-relaxed font-light">
+<li class="flex gap-3"><span class="text-primary mt-1.5"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">circle</span></span> Création de <strong>CarsChariow.com</strong> : Marketplace de voitures d'occasion et neuves (HTML, CSS, JS, TailwindCSS, PHP/MySQL).</li>
+<li class="flex gap-3"><span class="text-primary mt-1.5"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">circle</span></span> Création de <strong>style2style.shop</strong> : Plateforme e-commerce mode et beauté (HTML, CSS, JS, TailwindCSS, PHP/MySQL).</li>
+</ul>
+</div>
+</div>
+<!-- Role 04 -->
+<div class="relative pl-12 md:pl-16 group">
+<div class="absolute left-2.5 md:-left-1.5 top-0 w-3 h-3 rounded-full bg-outline-variant z-10"></div>
+<div class="flex flex-col md:flex-row md:items-baseline justify-between mb-4">
+<div>
+<h3 class="font-headline text-2xl font-bold tracking-tight text-on-surface">Stagiaire Informatique</h3>
+<p class="text-secondary font-medium tracking-wide">IFAN (Institut Fondamental d'Afrique Noire) • <span class="text-on-surface-variant font-normal">Dakar</span></p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-outline mt-2 md:mt-0">Mai 2023 — Juil 2023</span>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl transition-all duration-500 hover:bg-surface-container-highest group-hover:-translate-y-1">
+<p class="text-on-surface-variant font-light leading-relaxed">
+                            Conception d'un prototype de site de gestion des ressources linguistiques du SÉNÉGAL au sein du département informatique.
+                        </p>
+</div>
+</div>
+</section>
+<!-- Sidebar / Skills -->
+<aside class="lg:col-span-4 space-y-12">
+<!-- Core Skills Panel -->
+<div class="bg-surface-container-high p-8 rounded-xl relative overflow-hidden">
+<!-- Decor background glow -->
+<div class="absolute -top-24 -right-24 w-48 h-48 bg-primary/10 blur-[80px]"></div>
+<h4 class="font-headline text-xl font-bold mb-8 flex items-center gap-3"><span class="material-symbols-outlined text-secondary">token</span> Compétences</h4>
+<div class="grid grid-cols-1 gap-4">
+<div class="bg-surface-container p-4 rounded-lg flex items-center gap-4 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-primary text-2xl">code</span>
+<span class="text-sm font-semibold">Programmation Web</span>
+</div>
+<div class="bg-surface-container p-4 rounded-lg flex items-center gap-4 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-secondary text-2xl">lan</span>
+<span class="text-sm font-semibold">Admin. Réseau</span>
+</div>
+<div class="bg-surface-container p-4 rounded-lg flex items-center gap-4 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-primary text-2xl">security</span>
+<span class="text-sm font-semibold">Outils de Sécurité</span>
+</div>
+<div class="bg-surface-container p-4 rounded-lg flex items-center gap-4 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-secondary text-2xl">terminal</span>
+<span class="text-sm font-semibold">Systèmes d'exploitation</span>
+</div>
+<div class="bg-surface-container p-4 rounded-lg flex items-center gap-4 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-primary text-2xl">build</span>
+<span class="text-sm font-semibold">Maintenance Info.</span>
+</div>
+</div>
+</div>
+<!-- Expertise Section -->
+<div class="space-y-6">
+<h4 class="font-headline text-lg font-bold tracking-tight uppercase"><span class="material-symbols-outlined text-secondary">token</span> Maîtrise Technique</h4>
+<div class="space-y-4">
+<div class="group">
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-medium text-on-surface">Programmation Web</span>
+<span class="text-xs text-outline">95%</span>
+</div>
+<div class="h-1 w-full bg-outline-variant/20 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[95%]"></div>
+</div>
+</div>
+<div class="group">
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-medium text-on-surface">Configuration Réseau</span>
+<span class="text-xs text-outline">90%</span>
+</div>
+<div class="h-1 w-full bg-outline-variant/20 rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[90%]"></div>
+</div>
+</div>
+<div class="group">
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-medium text-on-surface">Sécurité &amp; Maintenance</span>
+<span class="text-xs text-outline">85%</span>
+</div>
+<div class="h-1 w-full bg-outline-variant/20 rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[85%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="p-8 border border-outline-variant/20 rounded-xl bg-surface-container-lowest relative">
+<p class="text-sm text-on-surface-variant italic leading-relaxed mb-6">"Mon adaptabilité et ma proactivité sauront être des atouts majeurs dans toute entreprise ou projets"</p>
+<a class="text-primary font-headline text-xs font-bold uppercase tracking-widest flex items-center gap-2 group" href="./contact.html">Travaillons ensemble <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span></a>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 border-t border-zinc-800/30 bg-zinc-950">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="text-lg font-black text-zinc-200 font-headline">Gelase GAUTHO</div>
+
+<div class="font-inter text-xs tracking-widest uppercase text-zinc-500">© 2026 Dev Web. Expertise supérieure.</div>
+</div>
+
+
+</footer>
+</body></html>
